@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VibeFlix - Movie App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header Section -->
+        <header class="header" id="main-header">
+            <h1 class="app-title" id="app-title">VibeFlix</h1>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section" id="search-section">
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    class="search-input" 
+                    id="movie-search-input"
+                    placeholder="Search for movies..."
+                    autocomplete="off"
+                >
+                <button class="search-button" id="search-button">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- Sorting and Filtering Section -->
+        <section class="controls-section" id="controls-section">
+            <div class="controls-container">
+                <div class="sort-controls">
+                    <label for="sort-select" class="control-label">Sort by:</label>
+                    <select id="sort-select" class="control-select">
+                        <option value="popularity">Popularity</option>
+                        <option value="rating">Rating</option>
+                        <option value="title">Title</option>
+                        <option value="release_date">Release Date</option>
+                    </select>
+                </div>
+                <div class="filter-controls">
+                    <label for="genre-filter" class="control-label">Genre:</label>
+                    <select id="genre-filter" class="control-select">
+                        <option value="">All Genres</option>
+                    </select>
+                </div>
+                <div class="view-controls">
+                    <button id="grid-view" class="view-button active" aria-label="Grid view">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="7" height="7"></rect>
+                            <rect x="14" y="3" width="7" height="7"></rect>
+                            <rect x="14" y="14" width="7" height="7"></rect>
+                            <rect x="3" y="14" width="7" height="7"></rect>
+                        </svg>
+                    </button>
+                    <button id="list-view" class="view-button" aria-label="List view">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="8" y1="6" x2="21" y2="6"></line>
+                            <line x1="8" y1="12" x2="21" y2="12"></line>
+                            <line x1="8" y1="18" x2="21" y2="18"></line>
+                            <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                            <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                            <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Loading Section -->
+        <section class="loading-section" id="loading-section" style="display: none;">
+            <div class="loading-spinner">
+                <div class="spinner"></div>
+                <p>Loading movies...</p>
+            </div>
+        </section>
+
+        <!-- Movies Grid Section -->
+        <main class="movies-section" id="movies-section">
+            <div class="movies-grid" id="movies-grid">
+                <!-- Movies will be dynamically loaded here -->
+            </div>
+        </main>
+
+        <!-- Pagination Section -->
+        <section class="pagination-section" id="pagination-section">
+            <div class="pagination-container">
+                <button id="prev-page" class="pagination-button" disabled>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="15,18 9,12 15,6"></polyline>
+                    </svg>
+                    Previous
+                </button>
+                <span id="page-info" class="page-info">Page 1</span>
+                <button id="next-page" class="pagination-button">
+                    Next
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9,18 15,12 9,6"></polyline>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer" id="app-footer">
+            <p>&copy; 2025 VibeFlix. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
+

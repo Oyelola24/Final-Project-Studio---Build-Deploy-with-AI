@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the app responsive on mobile devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Todo List</title>
+  <!-- Link to the CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="todo-container">
+    <h1>Todo List</h1>
+    
+    <!-- Input area for adding new tasks -->
+    <div class="input-section">
+      <input type="text" id="task-input" placeholder="Enter a new task...">
+      <button id="add-btn">Add</button>
+      <button id="clear-btn" class="clear-btn">Clear All</button>
+    </div>
+
+    <!-- Unordered list that will hold all tasks -->
+    <ul id="task-list"></ul>
+  </div>
+
+  <!-- Link to the JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
